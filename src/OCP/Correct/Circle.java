@@ -1,0 +1,7 @@
+package OCP.Correct;
+
+public class Circle implements Drawable{
+    public void draw(){
+        System.out.println("Drawing the circle");
+    }
+}
